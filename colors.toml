@@ -1,0 +1,36 @@
+# Byblos — from the Levantine Sunset collection.
+# terracotta and sea-glass on a limestone base.
+mode = "light"
+
+accent = "#B5502C"
+selection = "#BBC7BF"
+muted = "#ABA38F"
+
+background = "#EFEBE0"
+dark_background = "#E7E2D6"
+darker_background = "#DDD7C9"
+lighter_background = "#E6E1D4"
+
+foreground = "#2A2231"
+dark_foreground = "#827985"
+light_foreground = "#4A4150"
+bright_foreground = "#17121C"
+
+hyprland_active_border = "rgba(b5502cee) rgba(2b7b74ee) 45deg"
+hyprland_inactive_border = "rgba(aba38faa)"
+
+red = "#B5452F"
+yellow = "#966A0E"
+orange = "#B8601F"
+green = "#5F7A2C"
+cyan = "#2B7B74"
+blue = "#3F62A6"
+magenta = "#A0487D"
+brown = "#7A5034"
+
+bright_red = "#C4573C"
+bright_yellow = "#A87A1A"
+bright_green = "#6C8A34"
+bright_cyan = "#358C84"
+bright_blue = "#4D72B8"
+bright_magenta = "#B05A8E"
